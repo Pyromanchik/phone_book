@@ -2,7 +2,7 @@ from pprint import pprint
 import csv
 import re
 
-with open("phonebook_raw.csv", encoding="utf-8") as f:
+with open("../phonebook_raw.csv", encoding="utf-8") as f:
     rows = csv.reader(f, delimiter=",")
     contacts_list = list(rows)
 
@@ -55,7 +55,7 @@ fix_phone()
 contacts_list = merge_duplicates()
 
 # Сохраняем результат
-with open("phonebook.csv", "w", encoding="utf-8") as f:
+with open("../phonebook.csv", "w", encoding="utf-8") as f:
     datawriter = csv.writer(f)
     datawriter.writerows(contacts_list)
 
